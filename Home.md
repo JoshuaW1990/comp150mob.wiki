@@ -1,8 +1,8 @@
 
 Welcome to the comp150mob wiki!
 
-Jun Wang
-Eric Hochwald
+Jun Wang,
+Eric Hochwald,
 Alexander Jackson
 
 #09/15/2016
