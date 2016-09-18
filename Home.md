@@ -9,9 +9,7 @@ Welcome to the comp150mob wiki!
 2. Music fans, people who want to find something new to listen to, vinyl collectors, appreciators of art. 
 
 
-3.
-
-The two most important views are going to be the album and artist views shown below:
+3. The two most important views are going to be the album and artist views shown below:
 
 [[http://i.imgur.com/eTOi0VT.png]]
 
