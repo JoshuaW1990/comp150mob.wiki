@@ -49,9 +49,9 @@ In the second and third region, people can select the tags and the genre they wa
     - Interaction with other apps like itunes, spotify, etc.
 
 9. The market plan:
-We can put up advertisements for the app around music shows
+    - We can put up advertisements for the app around music shows
     - We can recommend our apps in some musical forum and distribute it on the google store as a free app.
-    - Invite(or hire?) someone to write some good music review with some popular albums according to the trends(?)
+    - Invite or hire someone to write some good music review with some popular albums according to the trends.
     - Or we can pay for some good music critics from the forum and put it in our app at the specific album section.
 
 
