@@ -19,8 +19,8 @@ Welcome to the comp150mob wiki!
 
 
 4. The platform:
-Data Storage: using SQL database and stored on  Amazon cloud?
-Application Server: Using some open source Java 
+Data Storage: using SQL database and stored on  Amazon cloud
+Application Server: Using some open source Java Application Server
 
 5. The core functionality:
     - Store the information of the albums in the database that is easy to fetch.
