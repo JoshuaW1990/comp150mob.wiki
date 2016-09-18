@@ -11,7 +11,7 @@ Welcome to the comp150mob wiki!
 
 3.
 
-[Imgur](http://i.imgur.com/ffol1eO.png)
+[[http://i.imgur.com/ffol1eO.png]]
 
 4. The platform:
 Data Storage: using SQL database and stored on  Amazon cloud?
