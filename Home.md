@@ -12,6 +12,7 @@ Alexander Jackson
 
 
 3. The two most important views are going to be the album and artist views shown below:
+![alt text](http://i.imgur.com/eTOi0VT.png)
 
 [[http://i.imgur.com/eTOi0VT.png]]
 
