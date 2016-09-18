@@ -11,7 +11,14 @@ Welcome to the comp150mob wiki!
 
 3.
 
+The two most important views are going to be the album and artist views shown below:
+
+[[http://i.imgur.com/eTOi0VT.png]]
+
+
 [[http://i.imgur.com/ffol1eO.png]]
+
+
 
 4. The platform:
 Data Storage: using SQL database and stored on  Amazon cloud?
