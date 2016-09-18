@@ -1,7 +1,9 @@
 
 Welcome to the comp150mob wiki!
 
-
+Jun Wang
+Eric Hochwald
+Alexander Jackson
 
 #09/15/2016
 1. There is a lot of music out these days. Especially with the internet, that makes music easily available, how do people decide what new music to listen to? We want to create a mobile app platform that allows users to rate albums of music, and discuss its contents; kind of like a rotten tomatoes for music. Instead of having long, formal reviews, the discussion of the music will be in a more mobile-friendly environment and look more like a youtube comment section. 
