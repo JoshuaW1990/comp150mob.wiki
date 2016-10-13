@@ -16,11 +16,13 @@
 
 - Implemented the basic search function: Now user can search the artist in the demo database according to the artist's name. If the app find the corresponding artist, the app will transist to that page. The corresponding image and the artist name will be shown correctly. Here is the snapshot for a search of a band named "[A Bad Think](http://www.sputnikmusic.com/bands/A-Bad-Think/28976/)"(We didn't access the album information with the app yet):
 
+![](https://github.com/JoshuaW1990/comp150mob/blob/experimental/screenshot/10122016/login.png?raw=true)
+![](https://github.com/JoshuaW1990/comp150mob/blob/experimental/screenshot/10122016/search.png?raw=true)
 ![](https://github.com/JoshuaW1990/comp150mob/blob/experimental/screenshot/10122016/artistinfo.png?raw=true)
 
 
 # What we planned to do next:
-- [ ] Completed the artist page such that, user can also find the correct albums on the artist page.
+- [ ] Completed the artist page such that user can also find the correct albums on the artist page.
 - [ ] Add the artist bio to the artistbio page for all the artist with the firebase.
 - [ ] Add new nodes for each user in the database such that, the user can record all the artists who they like and who they dislike. Besides that, the user can rate the album by giving a specific score.
 - [ ] Edit the front-end design, to make the look of the view more user-friendly.
