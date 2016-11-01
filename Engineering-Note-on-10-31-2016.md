@@ -3,7 +3,7 @@
 Test of the main feature of our app.
 
 ## Lint
-The initial lint scan result is in the folder named [tests](https://github.com/JoshuaW1990/comp150mob/tree/experimental/tests). After editing the errors from this lint report, the final lint report is stored in a folder named All relevant lint errors were resolved, some were ignored due to a bug we have yet to deal with, and parts of the code that are only partially complete. [lintreport. (https://github.com/JoshuaW1990/comp150mob/tree/experimental/lintreport).
+The initial lint scan result is in the folder named [tests](https://github.com/JoshuaW1990/comp150mob/tree/experimental/tests). After editing the errors from this lint report, the final lint report is stored in a folder named [lintreport] (https://github.com/JoshuaW1990/comp150mob/tree/experimental/lintreport).
 
 ## Fabric
 We have installed fabric in android studio and start to utilize crashlytics to record the crash events when testing the app in the emulator.
