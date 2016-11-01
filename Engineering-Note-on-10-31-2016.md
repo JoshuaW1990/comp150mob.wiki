@@ -13,5 +13,5 @@ Here is the screenshot of the fabric dashboard of the crash report of our app:
 
 ## Static Analysis
 In order to test our app statically, we ran our compiled .apk file through Veracode. With a low policy evaluation our app scored a 90 as a security rating. A screenshot of the above report can be seen below:
-[Imgur](http://i.imgur.com/pqS36lq.png)
+(http://i.imgur.com/pqS36lq.png)
  
