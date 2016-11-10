@@ -13,4 +13,5 @@
 
 ### Work completed by Alex
 - Linked the login authentication behavior on both sign-in and valid registration to bring the user to the search fragment.
+- Combed through our source code to clean up inconsistencies and debugging features.
 - Handled the logistics of pushing the app to the Google Play Store! 
