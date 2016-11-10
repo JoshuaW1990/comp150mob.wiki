@@ -1,6 +1,6 @@
 # What we completed:
 
-## Work completed by Jun
+### Work completed by Jun
 
 - Used the navigation view to reorganize all the view of the app.
 - Used the fragment for the main activity such that users can switch different fragment like login, logout, search, etc in the main activity together.
@@ -10,3 +10,7 @@
 - Wrote functions for reading and writing data into the firebase for storing the artist info.
 - Wrote the activities for showing the list of artists or albums by searching through spotify.
 - Wrote the scrollview activity of artist which could show the album list view as well.
+
+### Work completed by Alex
+- Linked the login authentication behavior on both sign-in and valid registration to bring the user to the search fragment.
+- Handled the logistics of pushing the app to the Google Play Store! 
