@@ -10,3 +10,4 @@ Due to limited resource, the marketing for our app has been done mostly through 
 
 ### Other notes/changes
 - The navigation view (pops out on the left side) was changed to have a dynamic layout that changes based on whether or not a user is logged in.
+- Add an album page for a single album like an artist page
