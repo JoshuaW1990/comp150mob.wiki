@@ -3,12 +3,15 @@
 ## Alex Jackson
 
 #### 1. What did learn technically?
-
+There were several technical things that I learned during the process of this course. To begin, I had no experience with any sort of mobile development (and little experience with Java), so developing in android studio gave me a new insight into the world of android. In addition, I hadn’t had too much experience with databases, so using firebase was a good introduction into how to connect an application with some sort of data store. Finally, due to the nature of how mobile apps (often) must be build, I learned about multi-threaded applications and how to properly think about separating different processes.
 #### 2. What did you learn professionally? Please note: this is not the same as the above question.
+Professionally, I learned that proper planning is very important. It’s imperative to plan such that you have the correct blend between what you may be able to take slight shortcuts with to get a MVP ASAP, and what you should robustly implement from the beginning. For example, our group used a webcrawler to pull the urls of several different albums to use as images for our application. We ended up switching to using the Spotify api, but we should have thought far enough ahead to just begin by integrating the api.
 #### 3. What do you wish I could have done differently?
+Following my previous response, I wish we had planned a little more thoroughly. It’s not necessarily that we didn’t plan enough, it’s that we didn’t plan intelligently. We were way too broad in our initial planning and included a ton of different features that we never even ended up completing. It would have been much more efficient if we had focused on the most vital aspects of our application first, then move on to planning/developing more features after the vital ones were completed.
 #### 4. If you were to do this all over again, what would you do differently?
+If I were to do it all over again, I would focus more on building the functionality of the app slowly, but really nail down what is implemented at first. This would including building the features one by one, starting with the most important things first (e.g search feature, rating feature, comments, login). 
 #### 5. If you could make one change to this Mobile Development course, what would it be and why?
-
+It have been nice if there were more workshopping sessions with some of the key aspects of building an application. For example, with someone with no background in databases/servers, it was difficult to be thrown into a project like this and just get going. Although it is a good learning experience to learn how to build these functions without guidance, it can be frustrating at times. Some of the most helpful classes were those in which someone demo’d some sort of framework/webservice/api that could be helpful to building a mobile application. 
 
 ## Jun Wang
 
